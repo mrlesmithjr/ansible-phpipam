@@ -1,3 +1,5 @@
+> **This repository is archived and no longer maintained.** Its PHP version detection is broken on every current PHP release. Existing Galaxy installs keep working, but there will be no further fixes.
+
 # ansible-phpipam
 
 Ansible role to install/configure phpIPAM
